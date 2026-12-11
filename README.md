@@ -6,7 +6,7 @@ To construct and simulate a thin-film deposition process on a silicon substrate 
 
 ## Learning outcomes
 •	Create or open a simple wafer-based process model.
-•	Add a deposition step to a virtual silicon wafer.
+•	Add a deposition step to a virtual silicon wafer. 
 •	Build and inspect the resulting 3D structure.
 •	Compare film thickness settings and record the resulting virtual measurements.
 
